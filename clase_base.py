@@ -1,5 +1,5 @@
 from datetime import datetime
-from Clase_paciente import Paciente
+from clase_extra_1 import Paciente
 
 
 class ServicioMedico:
@@ -72,3 +72,9 @@ class ServicioMedico:
 
     def es_urgente(self):
         return False
+
+
+
+    def __str__(self):
+        return f'Datos del servicio médico del paciente\nFecha: {self.fecha}\nHora: {self.hora}hrs\nPaciente: {self.paciente}'
+
